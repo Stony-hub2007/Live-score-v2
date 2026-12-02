@@ -32,5 +32,5 @@ class Stockage
         if (file_put_contents(self::fichier(), $json . "\n", LOCK_EX) === false) {
             throw new RuntimeException('ecriture impossible dans ' . self::fichier());
         }
-    k
+    }
 }
