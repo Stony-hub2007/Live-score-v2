@@ -21,8 +21,8 @@ class Classement
             } elseif ($m['sd'] < $m['se']) {
                 $equipes[$m['ext']]['pts'] += 3;
             } else {
-               $equipes[$m['dom']]['pts'] += 1;
-               $equipes[$m['ext']]['pts'] += 1;
+               //$equipes[$m['dom']]['pts'] += 1;
+               //$equipes[$m['ext']]['pts'] += 1;
             }
         }
         $liste = array_values($equipes);
