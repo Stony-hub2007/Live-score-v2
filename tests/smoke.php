@@ -51,4 +51,4 @@ if ($jeton !== '') {
     controle('le nombre de matchs a augmente de 1', $apres === $avant + 1);
 }
 echo "----\n" . ($echecs === 0 ? "Application conforme\n" : "$echecs controle(s) en echec\n");
-exit($echecs > 0 ? 1 : 0);
+exit($echecs > 0 ? 1 : 0)S
